@@ -44,7 +44,7 @@ hyper = { version = "1", features = ["server", "http1"] }
 hyper-util = { version = "0.1", features = ["tokio", "service"] }
 http-body-util = "0.1"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "io-std", "net"] }
-notify = { version = "8.2", default-features = false, features = ["macos_fsevent"] }
+notify = { version = "9.0", default-features = false, features = ["macos_fsevent"] }
 serde_yaml_ng = "0.10"
 sha2 = "0.11"
 similar = "3.2"
